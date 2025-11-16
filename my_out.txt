@@ -1,0 +1,44 @@
+
+*********
+FCFS
+	Processes	Burst time	Waiting time	Turn around time
+	1		6		1		7
+	2		8		7		15
+	3		7		15		22
+	4		3		22		25
+
+Average waiting time = 11.25
+Average turn around time = 17.25
+
+*********
+SJF
+	Processes	Burst time	Waiting time	Turn around time
+	1		6		3		9
+	2		8		16		24
+	3		7		8		15
+	4		3		0		3
+
+Average waiting time = 6.75
+Average turn around time = 12.75
+
+*********
+Priority
+	Processes	Burst time	Waiting time	Turn around time
+	1		6		1		7
+	2		8		7		15
+	3		7		15		22
+	4		3		22		25
+
+Average waiting time = 11.25
+Average turn around time = 17.25
+
+*********
+RR Quantum = 2
+	Processes	Burst time	Waiting time	Turn around time
+	1		6		11		17
+	2		8		15		23
+	3		7		17		24
+	4		3		12		15
+
+Average waiting time = 13.75
+Average turn around time = 19.75
